@@ -1,0 +1,10 @@
+.lista-suspensa-form {
+    width: 100%;
+    box-sizing: border-box;
+    font-family: inherit;
+    color-scheme: dark;
+}
+  
+.lista-suspensa-form:focus {
+    outline: 2px solid #ffffff;
+}
